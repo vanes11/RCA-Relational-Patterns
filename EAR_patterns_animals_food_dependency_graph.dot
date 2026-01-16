@@ -1,0 +1,18 @@
+strict digraph  {
+23 [label="{C_food_4||f1\nf2\nf3\nf4\nf5\nf6}", shape=record];
+19 [label="{C_animals_3||a1\na2\na3\na4}", shape=record];
+28 [label="{C_food_5||f1\nf2\nf3\nf4}", shape=record];
+20 [label="{C_animals_2|herbivore|a1\na4}", shape=record];
+24 [label="{C_food_3|fruit|f1\nf4}", shape=record];
+26 [label="{C_food_2|grass|f2\nf3}", shape=record];
+22 [label="{C_animals_1|carnivore|a2\na3}", shape=record];
+27 [label="{C_food_1|meat|f5\nf6}", shape=record];
+25 [label="{C_food_0|grass\nfruit\nmeat|}", shape=record];
+21 [label="{C_animals_0|carnivore\nherbivore|}", shape=record];
+19 -> 23  [label="exist eat"];
+20 -> 28  [label="exist eat"];
+20 -> 24  [label="exist eat"];
+20 -> 26  [label="exist eat"];
+22 -> 27  [label="exist eat"];
+21 -> 25  [label="exist eat"];
+}

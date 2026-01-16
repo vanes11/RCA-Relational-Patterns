@@ -1,0 +1,21 @@
+digraph G { 
+	rankdir=BT;
+	margin=0;
+	node [margin="0.03,0.03",fontname="DejaVu Sans"];
+	ranksep=0.3;
+	nodesep=0.2;
+//graph[label="name:food,concept number:6,object number:6,attribute number:7"
+23 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_4</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/></td></tr><tr><td>f1<br/>f2<br/>f3<br/>f4<br/>f5<br/>f6<br/></td></tr></table>>];
+24 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_3</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/>exist eat_r(Concept_animals_2)<br/>fruit<br/></td></tr><tr><td>f1<br/>f4<br/></td></tr></table>>];
+25 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_0</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/>exist eat_r(Concept_animals_2)<br/>grass<br/>fruit<br/>meat<br/>exist eat_r(Concept_animals_1)<br/>exist eat_r(Concept_animals_0)<br/></td></tr><tr><td><br/></td></tr></table>>];
+26 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_2</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/>exist eat_r(Concept_animals_2)<br/>grass<br/></td></tr><tr><td>f2<br/>f3<br/></td></tr></table>>];
+27 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_1</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/>meat<br/>exist eat_r(Concept_animals_1)<br/></td></tr><tr><td>f5<br/>f6<br/></td></tr></table>>];
+28 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_food_5</td></tr><tr><td>exist eat_r(Concept_animals_3)<br/>exist eat_r(Concept_animals_2)<br/></td></tr><tr><td>f1<br/>f2<br/>f3<br/>f4<br/></td></tr></table>>];
+	28:p -> 23:p
+	27:p -> 23:p
+	25:p -> 24:p
+	25:p -> 26:p
+	25:p -> 27:p
+	24:p -> 28:p
+	26:p -> 28:p
+}

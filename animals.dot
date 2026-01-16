@@ -1,0 +1,16 @@
+digraph G { 
+	rankdir=BT;
+	margin=0;
+	node [margin="0.03,0.03",fontname="DejaVu Sans"];
+	ranksep=0.3;
+	nodesep=0.2;
+//graph[label="name:animals,concept number:4,object number:4,attribute number:8"
+19 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_animals_3</td></tr><tr><td>exist eat(Concept_food_4)<br/></td></tr><tr><td>a1<br/>a2<br/>a3<br/>a4<br/></td></tr></table>>];
+20 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_animals_2</td></tr><tr><td>exist eat(Concept_food_3)<br/>exist eat(Concept_food_5)<br/>exist eat(Concept_food_4)<br/>exist eat(Concept_food_2)<br/>herbivore<br/></td></tr><tr><td>a1<br/>a4<br/></td></tr></table>>];
+21 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_animals_0</td></tr><tr><td>exist eat(Concept_food_3)<br/>exist eat(Concept_food_5)<br/>exist eat(Concept_food_4)<br/>carnivore<br/>exist eat(Concept_food_0)<br/>exist eat(Concept_food_1)<br/>exist eat(Concept_food_2)<br/>herbivore<br/></td></tr><tr><td><br/></td></tr></table>>];
+22 [shape=none,label=<<table border="0" cellborder="1" cellspacing="0" port="p"><tr><td>Concept_animals_1</td></tr><tr><td>exist eat(Concept_food_4)<br/>carnivore<br/>exist eat(Concept_food_1)<br/></td></tr><tr><td>a2<br/>a3<br/></td></tr></table>>];
+	20:p -> 19:p
+	22:p -> 19:p
+	21:p -> 20:p
+	21:p -> 22:p
+}
